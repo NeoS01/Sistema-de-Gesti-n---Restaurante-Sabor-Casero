@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Sabor Casero - Sistema de Gestión</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Restaurante Sabor Casero</h1>
+            <p class="subtitle">Sistema de Gestión Integral</p>
+        </header>
+
+        <!-- Panel de Control -->
+        <div class="control-panel">
+            <button class="btn btn-primary" onclick="mostrarMenuCompleto()">Ver Menú Completo</button>
+            <button class="btn btn-secondary" onclick="mostrarFormularioBusqueda()">Buscar Plato</button>
+            <button class="btn btn-success" onclick="mostrarFormularioAgregar()">Agregar Plato</button>
+            <button class="btn btn-info" onclick="mostrarFormularioPedido()">Nuevo Pedido</button>
+            <button class="btn btn-warning" onclick="generarReporteDelDia()">Reporte del Día</button>
+        </div>
+
+        <!-- Área de Contenido Dinámico -->
+        <div id="contenido" class="content-area">
+            <div class="welcome-message">
+                <h2>Bienvenido al Sistema de Gestión</h2>
+                <p>Selecciona una opción del panel de control para comenzar</p>
+            </div>
+        </div>
+
+        <!-- Modal para Formularios -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="cerrarModal()">&times;</span>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Estudiante: Daniel Medrano Mollo</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
